@@ -1,0 +1,94 @@
+/* Full page */
+.login-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to bottom, #c7d2fe, #1e3a8a);
+  position: relative;
+  font-family: Arial, sans-serif;
+}
+
+/* Background image overlay */
+.background {
+  position: absolute;
+  inset: 0;
+  background: url("https://images.unsplash.com/photo-1506744038136-46273834b3fb") no-repeat center/cover;
+  opacity: 0.4;
+}
+
+/* Glass card */
+.login-card {
+  position: relative;
+  z-index: 1;
+  width: 350px;
+  padding: 30px;
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: white;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+/* Title */
+.login-card h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Inputs */
+.login-card input {
+  width: 100%;
+  margin-bottom: 15px;
+  padding: 8px;
+  border: none;
+  border-bottom: 1px solid rgba(255,255,255,0.5);
+  background: transparent;
+  color: white;
+  outline: none;
+}
+
+.login-card input::placeholder {
+  color: rgba(255,255,255,0.7);
+}
+
+/* Options row */
+.login-options {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  margin-bottom: 20px;
+}
+
+.login-options span {
+  cursor: pointer;
+}
+
+/* Button */
+.login-card button {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  background: #60a5fa;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-card button:hover {
+  background: #3b82f6;
+}
+
+/* Bottom text */
+.login-card p {
+  text-align: center;
+  font-size: 12px;
+  margin-top: 15px;
+}
+
+.login-card p span {
+  font-weight: bold;
+  cursor: pointer;
+}
